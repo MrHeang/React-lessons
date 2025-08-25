@@ -1,5 +1,5 @@
 import React from 'react';
-import './style/style.css'
+import './styles/style.css'
 import HomePage from './pages/HomePage';
 
 function App() {

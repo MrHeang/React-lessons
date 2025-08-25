@@ -3,9 +3,9 @@ import React from 'react'
 export default function IntroItem() {
   return (
     <div className='intro'>
-        <div className='intro__item'><img src="https://michiganross.umich.edu/sites/default/files/styles/max_1300x1300/public/images/news-story/butterfly.jpeg?itok=8GuV9Riu" alt="" /></div>
-        <div className='intro__item'><img src="https://img.freepik.com/photos-gratuite/gros-plan-beau-papillon-textures-interessantes-fleur-petale-orange_181624-7640.jpg?semt=ais_hybrid&w=740" alt="" /></div>
-        <div className='intro__item'><img src="https://media.istockphoto.com/id/477473902/photo/tea-plantations.jpg?s=2048x2048&w=is&k=20&c=tiwPjnNHBJxrEXs6XWjshgpuzEjFq-8L9zn1A6TDxFM=" alt="" /></div>
+        <div className='intro__item'><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWQGkPNkzXgduS5Leq-bGCLW-1imPoao0HUw&s" alt="" /></div>
+        <div className='intro__item'><img src="https://dsvd4nnfy5hd.cloudfront.net/public/market/preview/5044/aniom-AbIVOyr2-clean-fashion-intro.jpg" alt="" /></div>
+        <div className='intro__item'><img src="https://t3.ftcdn.net/jpg/00/35/69/38/360_F_35693861_JA9lucpUai2pAr4cqsdMqHrcMcRxVCdf.jpg" alt="" /></div>
     </div>
   )
 }

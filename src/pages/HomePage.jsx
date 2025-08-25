@@ -4,6 +4,7 @@ import Header from '../components/Header'
 import Products from '../components/Products'
 import Intro from '../components/Intro'
 import Footer from '../components/Footer'
+import ListStudent from '../components/ListStudent'
 
 
 export default function HomePage() {
@@ -11,6 +12,7 @@ export default function HomePage() {
     <div className='content'>
         <Header/>
         <Products/>
+        <ListStudent/>
         <Intro/>
         <Footer/>
     </div>

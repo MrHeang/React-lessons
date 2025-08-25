@@ -1,0 +1,15 @@
+create new app:
+1 install nodejs
+2 npm create vite@latest my-app
+3 cd my-app
+4 npm install
+5 npm run dev
+
+upload git:
+1. git init
+2. git add
+3. git remote add origin https://github.com/MrHeang/React-lessons.git 
+   (note: upload to local)
+4. git commit -m "commit"
+5. git remote add origin depo
+6. git push origin master
